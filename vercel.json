@@ -1,0 +1,33 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "outputDirectory": ".next",
+  "functions": {
+    "src/app/api/**/*.ts": {
+      "maxDuration": 30
+    }
+  },
+  "regions": ["iad1"],
+  "env": {
+    "DATABASE_URL": "@database_url",
+    "NEXTAUTH_SECRET": "@nextauth_secret",
+    "NEXTAUTH_URL": "@nextauth_url",
+    "MERCADOPAGO_ACCESS_TOKEN": "@mercadopago_access_token",
+    "MERCADOPAGO_PUBLIC_KEY": "@mercadopago_public_key",
+    "STRIPE_SECRET_KEY": "@stripe_secret_key",
+    "STRIPE_PUBLISHABLE_KEY": "@stripe_publishable_key",
+    "EMAIL_API_KEY": "@email_api_key",
+    "EMAIL_FROM": "@email_from",
+    "INSTAGRAM_ACCESS_TOKEN": "@instagram_access_token",
+    "WHATSAPP_NUMBER": "@whatsapp_number",
+    "REDIS_URL": "@redis_url",
+    "SENTRY_DSN": "@sentry_dsn"
+  },
+  "build": {
+    "env": {
+      "DATABASE_URL": "@database_url"
+    }
+  }
+}
